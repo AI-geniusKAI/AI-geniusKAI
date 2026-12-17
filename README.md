@@ -1,25 +1,38 @@
-# KAI · Computer Engineering at HKUST
+## About Me
 
-I’m an undergraduate at the Hong Kong University of Science and Technology with an extended major in Artificial Intelligence. I use computer vision and wearable sensors to study how basketball players move.
+I’m **KAI**, a Computer Engineering undergraduate at **HKUST** with an extended major in Artificial Intelligence. I’m interested in 3D human motion reconstruction and how wearable sensors might help when a camera loses sight of a joint.
 
-## [Hoopproly](https://github.com/AI-geniusKAI/hoopproly-showcase) · Basketball motion analysis
+## Hoopproly ⭐
 
-**Can we tell when the ball leaves a shooter’s hand if the camera loses sight of the wrist?**
+One jump shot feels effortless. The next feels off, and I can’t always tell what changed. I started Hoopproly after learning I’d been favouring one leg without realising it. Could 3D replay help players spot subtle changes like that early and train more safely?
 
-[![Illustration of a jump shot from set to follow-through, highlighting the predicted wrist position during occlusion.](https://raw.githubusercontent.com/AI-geniusKAI/hoopproly-showcase/main/shot-sequence.png)](https://github.com/AI-geniusKAI/hoopproly-showcase)
+[**Explore Project ↗**](https://ai-geniuskai.github.io/hoopproly-showcase/)
 
-*Illustration of a tracking challenge in Hoopproly.*
+<a href="https://ai-geniuskai.github.io/hoopproly-showcase/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/frame-105.png">
+    <img src="./assets/frame-105.gif" width="896" alt="Stephen Curry after landing at frame 105. The footage stays still while a virtual camera circles the estimated 3D skeleton and body. Open the interactive replay.">
+  </picture>
+</a>
 
-I built a macOS viewer that synchronises basketball footage, a 3D skeleton and a body model. As I step through a shot, the video overlay marks where the tracker had to predict the wrist’s position.
+*Frame 105 · Stephen Curry after landing. Both 3D views share one pose estimate. Only the virtual camera moves.*
 
-An experimental iOS mode aligns AirPods head-motion data with shot releases detected in video. Next, I want to test whether those signals improve release timing estimates during occlusion.
+I built an iOS app to record a shot and track the player. In my macOS viewer, I can compare the footage with a 3D skeleton and body model frame by frame. Next, I’d like to test how reliably a single camera can pick up changes in hip and knee flexion between shots.
 
-[Explore the replay system and its validation checks →](https://github.com/AI-geniusKAI/hoopproly-showcase#replay-checks)
+## Research Experience
 
-## Machine learning
+I’m the second author of the TRACS and DIDA manuscripts.
 
-- **Time series.** I designed matched controls and ablation studies to test how data selection affects pretraining.
-- **Tabular learning.** I worked on a project that uses feature and sample importance to guide data augmentation for small datasets.
+### TRACS · Data selection for time-series pretraining
+
+I designed matched controls and ablation studies to test whether the choice of time series affected performance at a fixed training budget. I wrote and optimised the sampling code, then replayed sampling sequences and counted tokens to check how much data each model saw.
+
+### DIDA · Data augmentation for small tabular datasets
+
+DIDA uses SHAP feature importance and Shapley values for individual training examples to guide data augmentation. I implemented the baselines and analysed ablation results to see how much each signal contributed.
+
+## Competitions
+
 - **Ranking.** I placed **37th of 579** on the public leaderboard for the 2025 Kaggle FlightRank competition.
 
 ## Tools for students
