@@ -21,13 +21,15 @@ I built an iOS app to record a shot and track the player. In my macOS viewer, I 
 
 ## Research Experience
 
-I’m the second author of the TRACS and DIDA manuscripts.
-
 ### TRACS · Data selection for time-series pretraining
+
+**Accepted at ICLR 2027** · *Second author*
 
 I designed matched controls and ablation studies to test whether the choice of time series affected performance at a fixed training budget. I wrote and optimised the sampling code, then replayed sampling sequences and counted tokens to check how much data each model saw.
 
 ### DIDA · Data augmentation for small tabular datasets
+
+*Second author*
 
 DIDA uses SHAP feature importance and Shapley values for individual training examples to guide data augmentation. I implemented the baselines and analysed ablation results to see how much each signal contributed.
 
